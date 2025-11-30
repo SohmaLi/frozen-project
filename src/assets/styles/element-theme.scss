@@ -1,0 +1,147 @@
+// Element Plus Custom Theme for Top Frozen
+// Custom overrides for Element Plus components
+
+// Custom overrides for specific components
+.el-menu {
+  border-right: none;
+}
+
+.el-menu-item {
+  height: 50px;
+  line-height: 50px;
+
+  &:hover {
+    background-color: #f8f9fa;
+  }
+
+  &.is-active {
+    background-color: #fff3cd;
+    color: #ff6b35;
+    border-left: 4px solid #ff6b35;
+  }
+}
+
+.el-card {
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+
+  &.is-hover-shadow:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.el-button {
+  border-radius: 8px;
+  font-weight: 500;
+
+  &.el-button--primary {
+    background-color: #ff6b35;
+    border-color: #ff6b35;
+
+    &:hover {
+      background-color: #ff7a4a;
+      border-color: #ff7a4a;
+    }
+  }
+
+  &.el-button--success {
+    background-color: #28a745;
+    border-color: #28a745;
+
+    &:hover {
+      background-color: #218838;
+      border-color: #218838;
+    }
+  }
+}
+
+.el-input {
+  .el-input__wrapper {
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+
+    &:hover {
+      border-color: #ff6b35;
+    }
+
+    &.is-focus {
+      border-color: #ff6b35;
+      box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+    }
+  }
+}
+
+.el-rate {
+  .el-rate__icon {
+    font-size: 18px;
+  }
+}
+
+.el-radio-group {
+  .el-radio-button {
+    .el-radio-button__inner {
+      border-radius: 8px;
+      border: 2px solid #e9ecef;
+
+      &:hover {
+        border-color: #ff6b35;
+        color: #ff6b35;
+      }
+    }
+
+    &.is-active .el-radio-button__inner {
+      background-color: #ff6b35;
+      border-color: #ff6b35;
+      color: white;
+    }
+  }
+}
+
+.el-input-number {
+  .el-input-number__decrease,
+  .el-input-number__increase {
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+
+    &:hover {
+      border-color: #ff6b35;
+      color: #ff6b35;
+    }
+  }
+}
+
+// Custom animations
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.el-card {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .el-menu-item {
+    height: 45px;
+    line-height: 45px;
+    font-size: 14px;
+  }
+
+  .el-button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .el-input {
+    .el-input__wrapper {
+      padding: 8px 12px;
+    }
+  }
+}

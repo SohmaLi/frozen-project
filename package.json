@@ -1,0 +1,33 @@
+{
+  "name": "top-frozen-frontend",
+  "version": "1.0.0",
+  "description": "Vue.js Frontend Application for Top Frozen",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "axios": "^1.5.0",
+    "element-plus": "^2.11.5",
+    "phaser": "^3.90.0",
+    "pinia": "^2.1.6",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "sass": "^1.66.1",
+    "vite": "^4.4.9"
+  },
+  "keywords": [
+    "vue",
+    "frontend",
+    "spa"
+  ],
+  "author": "Top Frozen Team",
+  "license": "MIT"
+}
